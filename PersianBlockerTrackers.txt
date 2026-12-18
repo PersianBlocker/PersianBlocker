@@ -35,6 +35,9 @@
 ||bl9.ir^
 ||analyt.ir^
 
+! torob.com:
+*$removeparam=torob_clid
+
 ! Specific !
 ! ===VV=== !
 ! digikala.com:
