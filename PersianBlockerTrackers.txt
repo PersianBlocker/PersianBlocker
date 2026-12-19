@@ -35,9 +35,6 @@
 ||bl9.ir^
 ||analyt.ir^
 
-! torob.com:
-*$removeparam=torob_clid
-
 ! Specific !
 ! ===VV=== !
 ! digikala.com:
@@ -46,6 +43,9 @@
 ||dgka.me^$removeparam=promo_position
 ||dgka.me^$removeparam=promo_creative
 ||dgka.me^$removeparam=bCode
+
+! torob.com:
+||torob.com^$removeparam=torob_clid
 
 ! zoomit.ir, zoomg.ir:
 ||sentry01.theforge.ir^
