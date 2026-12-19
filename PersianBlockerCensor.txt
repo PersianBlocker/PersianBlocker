@@ -1,6 +1,6 @@
 [uBlock Origin]
 ! Title: PersianBlockerCensor
-! Last modified: Mon, 30 Nov 2026 18:21:29 +0000
+! Last modified: Sat, 19 Dec 2026 05:46:20 +0000
 ! Expires: 7 days
 ! Description: Filters to block video censorship in Persian websites 
 ! License: https://github.com/PersianBlocker/PersianBlocker/blob/main/LICENSE
