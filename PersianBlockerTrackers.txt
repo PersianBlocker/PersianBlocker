@@ -1,6 +1,6 @@
 [uBlock Origin]
 ! Title: PersianBlockerTrackers
-! Last modified: Thu, 17 Sep 2026 06:34:04 +0000
+! Last modified: Sat, 19 Dec 2026 10:08:16 +0000
 ! Expires: 7 days
 ! Description: Filters to block trackers in Persian websites 
 ! License: https://github.com/PersianBlocker/PersianBlocker/blob/main/LICENSE
