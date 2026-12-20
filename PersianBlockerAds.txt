@@ -452,3 +452,6 @@ mobileweb.bankmellat.ir##.noSelect:style(-webkit-touch-callout: default !importa
 
 ! maktabkhooneh.org:
 maktabkhooneh.org##div:has(> a[rel="sponsored"])
+
+! entekhab.ir:
+entekhab.ir##.adv_content
