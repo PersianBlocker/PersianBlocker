@@ -25,8 +25,10 @@ jobs:
       - name: Modify last-updated field
         run: |
           DATE=$(date -Ru)
-          for f in $(git diff HEAD~1 --name-only); do
-              sed -i "0,/^! Last modified: /s/^\(! Last modified: \).*/\1$DATE/" $f
+          git diff -z --diff-filter=ACMR --name-only HEAD~1 -- '*.txt' | while IFS= read -r -d '' f; do
+              if [ -f "$f" ]; then
+                  sed -i "0,/^! Last modified: /s/^\(! Last modified: \).*/\1$DATE/" "$f"
+              fi
           done
 
       - name: Commit changes (if any)
