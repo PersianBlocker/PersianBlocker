@@ -147,7 +147,8 @@ sheypoor.com##div:has(> a[href^="https://banners.sheypoor.com/banner/"])
 ! telewebion.ir:
 ||hadeseh.simra.cloud^
 ||adengine.telewebion.ir^
-||data.telewebion.ir/broker/api/v1/message^$method=post
+||gateway.telewebion.ir/rahyab/api/v2/ads^
+||data.telewebion.ir/broker/api/v1/message^
 
 ! digikala.com:
 ! Ads in search results:
