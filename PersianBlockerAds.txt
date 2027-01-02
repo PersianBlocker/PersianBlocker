@@ -376,6 +376,7 @@ gapgpt.app##.ad-response-block
 ! web.bale.ai:
 web.bale.ai##div[data-testid="dialog-ad"]
 web.bale.ai##div[data-sentry-component="createSponsoredMessageItem"]
+web.bale.ai##div[data-sentry-component="CustomEventBarWrapper"]
 
 ! web.splus.ir:
 web.splus.ir##.ListItem:has(span.AdvertisementIcon)
