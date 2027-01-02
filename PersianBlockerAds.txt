@@ -1,6 +1,6 @@
 [uBlock Origin]
 ! Title: PersianBlockerAds
-! Last modified: Sat, 02 Jan 2027 01:54:49 +0000
+! Last modified: Sat, 02 Jan 2027 07:14:29 +0000
 ! Expires: 5 days
 ! Description: Filters to block ads in Persian websites 
 ! License: https://github.com/PersianBlocker/PersianBlocker/blob/main/LICENSE
