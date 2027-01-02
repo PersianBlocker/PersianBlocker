@@ -380,6 +380,7 @@ web.bale.ai##div[data-sentry-component="CustomEventBarWrapper"]
 
 ! web.splus.ir:
 web.splus.ir##.ListItem:has(span.AdvertisementIcon)
+web.splus.ir##.SponsoredMessage
 
 ! boursepress.ir:
 boursepress.ir##.sysbanner
